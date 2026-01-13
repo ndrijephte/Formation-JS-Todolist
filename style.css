@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #eb5409;
+  background: linear-gradient(
+    90deg,
+    rgba(235, 84, 9, 1) 6%,
+    rgba(235, 130, 99, 1) 45%,
+    rgb(244, 150, 113) 100%
+  );
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.globalinfo-container {
+  background: #b5ffed;
+  background: linear-gradient(
+    100deg,
+    rgba(181, 255, 237, 1) 0%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  /* height: 200px; */
+  width: 500px;
+  margin-top: 100px;
+  padding: 20px;
+  /* border: 6px solid #eb5409; */
+  border-radius: 20px;
+  box-shadow: 2px 2px 20px 0;
+}
+h2 {
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  letter-spacing: 4px;
+  font-weight: 800;
+  text-shadow: 1px 1px 2px rgba(235, 84, 9, 1);
+}
+form {
+  margin-bottom: 25px;
+}
+input {
+  height: 35px;
+  width: 50%;
+  border: none;
+  border-radius: 150px;
+  box-shadow: 0 0 9px 0;
+  background: linear-gradient(
+    90deg,
+    rgba(235, 84, 9, 1) 6%,
+    rgba(235, 130, 99, 1) 45%,
+    rgb(244, 150, 113) 100%
+  );
+  padding: 10px;
+}
+form input:focus {
+  border: 3px solid #ffee00;
+}
+
+input::placeholder {
+  color: rgba(181, 255, 237, 1);
+}
+ul {
+  text-align: left;
+}
+
+ul li {
+  list-style: none;
+  position: relative;
+  cursor: pointer;
+}
+
+ul li::before {
+  content: "✽";
+  color: #eb5409;
+}
+ul li::after {
+  opacity: 0;
+}
+
+ul li:hover:after {
+  content: " (Terminé) ";
+  opacity: 0;
+  font-size: 0.7rem;
+  color: #eb5409;
+  font-style: italic;
+  animation: animPseudoClass 1s forwards;
+}
+
+li.checked::before {
+  content: "✔";
+}
+
+ul li.checked:hover:after {
+  content: " (supprimer) ";
+  color: #eb5409;
+  font-size: 0.7rem;
+  font-style: italic;
+}
+
+@keyframes animPseudoClass {
+  to {
+    opacity: 1;
+  }
+}
